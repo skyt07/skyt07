@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I'm Shashi Kanth Yadav<br><br>💻 Student | 🎓 Engineering Student | 📍 Bangalore, India<br><br>I'm a student building web and programming skills through hands-on projects. I like learning by building things and improving them step by step.<br><br>🌱 Currently: exploring web development, cloud basics, and AI fundamentals<br>📚 Learning: programming fundamentals, databases, and cloud platforms<br>🎯 Looking for: a software development internship or entry-level role<br>🤝 Open to: collaboration, open-source contributions, and learning from other developers<br><br>📫 Let's connect:<br>LinkedIn: linkedin.com/in/shashi-kanth67<br>Email: wwwshashikanth9@gmail.com
+👋 Hi, I'm Shashi Kanth Yadav<br><br>💻 Student | 🎓 BCA Student | 📍 Bangalore, India<br><br>I'm a BCA student building web and programming skills through hands-on projects. I like learning by building things and improving them step by step.<br><br>🌱 Currently: exploring web development, cloud basics, and AI fundamentals<br>📚 Learning: programming fundamentals, databases, and cloud platforms<br>🎯 Looking for: a software development internship or entry-level role<br>🤝 Open to: collaboration, open-source contributions, and learning from other developers<br><br>📫 Let's connect:<br>LinkedIn: linkedin.com/in/shashi-kanth67<br>Email: wwwshashikanth9@gmail.com
 
 
 ## 🌐 Socials:
